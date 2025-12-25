@@ -1,30 +1,14 @@
-### IntelliJ IDEA ###
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-.kotlin
+# Compilados do Maven
+target/
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+# Configurações do IntelliJ IDEA
+.idea/
+*.iml
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-### VS Code ###
-.vscode/
-
-### Mac OS ###
+# Arquivos de Sistema (Mac)
 .DS_Store
+
+# Banco de Dados Local (H2)
+# Não subir o banco, pois o código DatabaseConnection.setup() cria ele zerado.
+data/
+*.db
